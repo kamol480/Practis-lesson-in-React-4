@@ -1,0 +1,37 @@
+@import "tailwindcss";
+.Container {
+  background-image: url("../src/assets/IMAGE\ \(16\).png");
+  background-size: cover;
+  height: 700px;
+}
+.body {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.Sec {
+  background-image: url("../src/assets/IMAGE\ \(17\).png");
+  width: 1440px;
+  background-repeat: no-repeat;
+  height: 464px;
+  color: white;
+  text-align: center;
+  padding-top: 200px;
+
+}
+.btnAdd {
+  padding: 12px 20px;
+  background: linear-gradient(blue,black);
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin: 20px 0;
+  margin-top: 120px;
+  margin-left: 80px;
+  position: absolute;
+  transition: background 0.3s ease;
+}
+
+.btnAdd:hover {
+  background: linear-gradient(to right, #003399, #274bdb);
+}
